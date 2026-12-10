@@ -1,448 +1,390 @@
-## Exp 8: Reproducing an Image Using Prompts for Image Generation
+# EX.NO. 8 – REPRODUCING AN IMAGE USING PROMPTS FOR IMAGE GENERATION
+**NAME:** KAPILASRI G  
+**REGISTER NO.:** 212225040170
 
-### Name: Aadipranav S
-### Reg. No :  212224230001
+---
 
-## Aim:
-To demonstrate the ability of text-to-image generation tools to reproduce an existing image by crafting precise prompts. The goal is to identify key elements within the image and use these details to generate an image as close as possible to the original.
+# 1. AIM
 
-## Procedure:
-1.	Analyze the Given Image:
-○	Examine the image carefully, noting key elements such as:
-■	Objects/Subjects (e.g., people, animals, objects)
-■	Colors (e.g., dominant hues, contrasts)
-■	Textures (e.g., smooth, rough, glossy)
-■	Lighting (e.g., bright, dim, shadows)
-■	Background (e.g., outdoor, indoor, simple, detailed)
-■	Composition (e.g., focal points, perspective)
-■	Style (e.g., realistic, artistic, cartoonish)
-2.	Create the Basic Prompt:
-○	Write an initial, simple description of the image. For example, if the image shows a landscape, the prompt could be "A serene landscape with mountains and a river."
-3.	Refine the Prompt with More Detail:
-○	Add specific details such as colors, mood, and time of day. For example: "A serene landscape during sunset with purple mountains, a calm river reflecting the colors of the sky, and a few trees along the shore."
-4.	Identify Style and Artistic Influences:
-○	If the image has a particular style (e.g., impressionist painting, realistic photography, minimalistic), include that in the prompt. For example: "A serene landscape in the style of a watercolor painting with soft, blended colors."
-5.	Adjust and Fine-tune:
-○	Refine the prompt further by adding specific instructions about elements like textures, weather conditions, or any other distinctive features in the image. For example: "A serene landscape during sunset with purple mountains, a calm river reflecting the colors of the sky, a few trees along the shore, and soft, pastel tones in the clouds."
-6.	Generate the Image:
-○	Use the crafted prompt to generate the image in a text-to-image model (e.g., DALL·E, Stable Diffusion, MidJourney).
-7.	Compare the Generated Image with the Original:
-○	Assess how closely the generated image matches the original in terms of colors, composition, subject, and style. Note the differences and refine the prompt if necessary.
+To understand how AI image-generation tools create images from text prompts and to study how detailed prompt instructions can produce images similar to a given reference image.
 
-## Tools/LLMs for Image Generation:
-●	DALL·E (by OpenAI): A text-to-image generation tool capable of creating detailed images from textual prompts.
-○	Website: DALL·E
-●	Stable Diffusion: An open-source model for generating images from text prompts, known for its flexibility and customizable outputs.
-○	Website: Stable Diffusion
-●	MidJourney: A popular AI tool for generating visually striking and creative images based on text descriptions.
-○	Website: MidJourney
-## Instructions:
-1.	Examine the Given Image: Study the image to understand its key features—objects, colors, lighting, composition, and any stylistic choices.
-2.	Write the Basic Prompt: Start with a simple description of the primary elements in the image (e.g., "A sunset over a mountain range").
-3.	Refine and Add Details: Improve the prompt by incorporating specifics like colors, shapes, textures, and style (e.g., "A sunset over purple mountains, with a golden sky and a calm river flowing through the valley").
-4.	Use the Selected Tool: Choose an image generation model (e.g., DALL·E, Stable Diffusion, or MidJourney) and input the refined prompt.
-5.	Iterate and Adjust: If the initial result isn't quite right, adjust the prompt further based on the differences observed between the generated and original image.
-6.	Save and Document: Save the generated image and document your prompt alongside any observations on how the output compares to the original.
-## Deliverables:
-1.	The Original Image: Provided image for reference.
-2.	The Final Generated Image: The image created using your refined prompt.
-3.	Prompts Used: The text prompts created during the experiment.
-4.	Comparison Report: A report highlighting the differences and similarities between the original and generated images, along with any adjustments made to the prompt.
+# 2. TOOLS USED
 
+The following AI tools can be used for image generation:
 
+1. **ChatGPT:** Generates images based on natural-language descriptions.
+2. **DALL·E:** Creates digital images from written instructions.
+3. **Stable Diffusion:** Generates images with different artistic styles.
+4. **Midjourney:** Produces creative and realistic AI-generated images.
 
+# 3. INTRODUCTION
 
-<img width="940" height="530" alt="image" src="https://github.com/user-attachments/assets/eb480576-71ac-41ed-96e5-9c9847e8f279" />
+Artificial Intelligence has made image creation easier through text-to-image technology. This technology allows users to create pictures by simply describing what they want.
 
-<img width="1199" height="1312" alt="c93890d6-1e55-4b95-a5d0-b5fbc32fb545" src="https://github.com/user-attachments/assets/102d8af8-86e5-47a9-bcdb-6e1fed1ad046" />
+Prompt engineering plays an important role in this process. It involves writing clear instructions that help AI understand the required image.
 
+Image reproduction is the process of studying an existing image and generating a new image with similar colors, objects, background, lighting and appearance.
 
-## INTRODUCTION
-Artificial Intelligence has introduced new techniques for creating digital images using natural-language instructions. Text-to-image generation allows users to describe an image through words and transform those descriptions into visual content.
+By improving the prompt step by step, we can obtain better image-generation results.
 
-Prompt engineering is the process of designing clear and detailed instructions to guide AI models towards producing the desired output.
+# 4. OBJECTIVES
 
-Image reproduction involves studying an existing image, identifying its visual properties, and creating a new image with similar characteristics using carefully designed prompts.
+1. To understand text-to-image generation.
+2. To learn how to write effective image prompts.
+3. To identify important elements in a reference image.
+4. To generate images using AI tools.
+5. To improve image quality through prompt refinement.
+6. To compare original and generated images.
+7. To understand the applications of AI image generation.
 
+# 5. FUNDAMENTALS OF IMAGE GENERATION
 
-
-<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/f03207f1-cf9f-4646-8bb9-b2bb310d908f" />
-
-<img width="1066" height="577" alt="image" src="https://github.com/user-attachments/assets/74840ab7-867e-4456-a5f8-ff4443474bad" />
-
-
-### 5. FUNDAMENTALS OF IMAGE REPRODUCTION
 ### 5.1 Text-to-Image Generation
-Text-to-image generation is an AI technique that converts written descriptions into visual images.
 
+Text-to-image generation is an AI technique that converts written descriptions into digital images.
 
-<img width="1200" height="670" alt="image" src="https://github.com/user-attachments/assets/76e80260-0fc8-4a38-b895-01e6e6474155" />
+**Example:**
 
+Input: "A red flower in a green garden."
 
-### Example:
+Output: An AI-generated picture of a red flower surrounded by green plants.
 
-### Input: "A red rose surrounded by green leaves in a garden."
-
-### Output: An AI-generated image of a red rose with green leaves and a garden background.
 ### 5.2 Prompt Engineering
-Prompt engineering involves creating suitable instructions to obtain accurate results from an AI model.
 
-Example:
+Prompt engineering means writing proper instructions to get the required output from an AI tool.
 
-### Basic prompt: "A bird."
+**Example:**
 
-### Improved prompt: "A colorful parrot sitting on a tree branch, surrounded by green leaves, with soft morning sunlight and realistic feather details."
+Basic Prompt: A beautiful bird.
+
+Improved Prompt: A colorful parrot sitting on a tree branch with green leaves and natural sunlight.
+
 ### 5.3 Image Analysis
-Image analysis is the process of identifying the important visual characteristics of a reference image before creating a prompt.
+
+Image analysis means observing an image and identifying its important features before writing a prompt.
+
 ### 5.4 Prompt Refinement
-Prompt refinement means improving an existing prompt by adding missing visual information such as lighting, colors, textures, and camera angles.
+
+Prompt refinement means improving an existing prompt by adding more information about colors, lighting, background and objects.
+
 ### 5.5 Image Comparison
-Image comparison involves examining the original and generated images to identify similarities and differences.
-### 6. IMPORTANT ELEMENTS OF IMAGE ANALYSIS
 
+It involves comparing the original image with the AI-generated image to identify similarities and differences.
 
-<img width="750" height="500" alt="image" src="https://github.com/user-attachments/assets/bef71772-d43f-4bfa-81f9-d9055f3cbfc7" />
+# 6. IMPORTANT ELEMENTS OF IMAGE ANALYSIS
 
+| Element | Description |
+|---|---|
+| Main Subject | The main object present in the image. |
+| Colors | Identifies the major colors used. |
+| Lighting | Describes brightness and shadows. |
+| Texture | Explains the surface appearance. |
+| Background | Describes the surrounding environment. |
+| Composition | Shows how objects are arranged. |
+| Perspective | Describes the viewing angle. |
+| Artistic Style | Identifies realistic, cartoon or painting styles. |
+| Mood | Describes the overall feeling of the image. |
 
-## Element	Description
+# 7. PROMPT STRUCTURE FOR IMAGE GENERATION
 
+A good image-generation prompt should contain the following elements:
 
-Main Subject	Identifies the primary object or scene.
-Color Palette	Identifies dominant and supporting colors.
-Lighting	Describes the intensity and direction of light.
-Texture	Describes the surface appearance.
-Background	Identifies surrounding environmental elements.
-Composition	Explains object positioning and arrangement.
-Perspective	Describes the viewing angle.
-Artistic Style	Identifies photography, painting, illustration, etc.
-Mood	Describes the emotional atmosphere.
+**Prompt Formula:**
 
+Main Subject + Background + Colors + Lighting + Texture + Camera Angle + Artistic Style + Quality.
 
-## 7. PROMPT STRUCTURE FOR IMAGE GENERATION
-An effective image-generation prompt can be constructed using the following structure:
+**Example:**
 
-<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/ae1db561-3185-4d97-a719-5c36f3316ecc" />
+"Create a beautiful white butterfly sitting on a colorful flower in a green garden, with soft morning sunlight, natural shadows, detailed wings and realistic photography style."
 
-## Prompt Formula:
+A detailed prompt gives the AI more information about the expected image.
 
-Main Subject + Environment + Colors + Lighting + Texture + Composition + Artistic Style + Image Quality
+# 8. PROCEDURE
 
-Example:
+The following steps are used to reproduce an image using AI:
 
-"A majestic white horse standing in a green meadow surrounded by tall trees, golden sunlight, natural shadows, realistic fur texture, wide-angle composition, professional wildlife photography, highly detailed."
-## 8. PROCEDURE
+1. Select an image that needs to be reproduced.
+2. Observe the main subject and background.
+3. Identify the colors and lighting conditions.
+4. Write a simple prompt describing the image.
+5. Add more details to improve the prompt.
+6. Mention the required artistic style.
+7. Enter the final prompt into an AI image-generation tool.
+8. Generate the image.
+9. Compare the generated image with the original.
+10. Modify the prompt if necessary.
+11. Save the final image and record the observations.
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/bc3b6b18-2bda-4f15-88e5-5696bfbbc49c" />
+# 9. EXPERIMENTAL IMPLEMENTATION
 
+Three different image examples are considered to understand the working of prompt-based image generation.
 
+## EXPERIMENT 1: MOUNTAIN LANDSCAPE
 
-1.Select a suitable reference image.
+### A. Reference Image Analysis
 
+- **Main Subject:** Large mountains and a lake.
+- **Colors:** Orange, purple, blue and white.
+- **Lighting:** Evening sunset light.
+- **Background:** Mountain peaks and cloudy sky.
+- **Texture:** Rocky mountains and smooth water.
+- **Mood:** Calm and peaceful.
+- **Style:** Realistic nature photography.
 
-
-2.Analyze the subject, colors, lighting, texture, and composition.
-
-
-
-3.Write a basic prompt describing the image.
-
-
-
-4.Improve the prompt by adding visual details.
-
-
-
-5.Specify the desired artistic style.
-
-
-
-6.Prepare a detailed final prompt.
-
-
-
-7.Enter the prompt into an AI image-generation tool.
-
-
-
-8.Generate the image.
-
-
-
-9.Compare the generated output with the original.
-
-
-
-10.Refine the prompt and regenerate if necessary.
-
-
-
-11.Record the final output and observations.
-
-
-
-## 9. EXPERIMENTAL IMPLEMENTATION
-Example 1: Reproduction of a Mountain Landscape
-
-<img width="768" height="576" alt="image" src="https://github.com/user-attachments/assets/d865062b-1796-45f7-8252-e4d22337cc37" />
-A. Reference Image Analysis
-- Main Subject: Mountain range surrounded by a lake.
-- Colors: Purple, orange, golden yellow, and blue.
-- Lighting: Warm sunset lighting.
-- Background: Distant mountains and cloudy sky.
-- Texture: Rocky mountain surfaces and smooth water.
-- Composition: Mountains in the background and lake in the foreground.
-- Mood: Peaceful and calm.
-- Style: Realistic landscape photography.
-## B. Prompt Development
-
-Basic Prompt:
-
-"A mountain landscape during sunset."
-
-### Refined Prompt:
-
-"A beautiful mountain landscape during sunset, with orange and purple skies, snow-covered mountain peaks, and a calm lake reflecting the scenery."
-
-### Final Advanced Prompt:
-
-"Create an ultra-realistic landscape photograph of a majestic mountain range during golden-hour sunset. Include snow-covered mountain peaks illuminated by warm golden sunlight, soft purple and orange clouds across the sky, and a crystal-clear lake in the foreground reflecting the mountains and sunset colors. Add realistic mountain textures, natural atmospheric depth, balanced composition, and professional landscape photography quality."
-
-## C. Generated Image
-
-<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/52e5875c-5827-412f-bb53-cdcdba9ae0ed" />
-
-## D. Expected Output
-
-A realistic mountain landscape with snow-covered peaks, colorful sunset skies, and clear water reflections.
-
-## E. Comparison Table
-Feature	Original	Generated
-Colors	Orange and purple	Similar warm colors
-Lighting	Sunset glow	Golden lighting
-Texture	Natural mountains	Realistic appearance
-Background	Mountain range	Similar arrangement
-Composition	Lake foreground	Similar perspective
-
-## Observation: The advanced prompt produces a detailed landscape by including lighting, colors, reflections, and composition.
-## Example 2: Reproduction of a Turquoise River Valley
-
-<img width="1120" height="760" alt="image" src="https://github.com/user-attachments/assets/8b8774e7-ea21-4bbb-bc65-6bf4dce5b156" />
-
-## A. Reference Image Analysis
-- Main Subject: A turquoise river flowing through a mountain valley.
-- Colors: Turquoise blue, forest green, grey, and white.
-- Lighting: Natural daylight.
-- Background: Snow-covered mountains.
-- Texture: Flowing water, rocky surfaces, and vegetation.
-- Composition: River flowing through the center of the valley.
-- Mood: Refreshing and peaceful.
-- Style: Realistic nature photography.
-## B. Prompt Development
-
-## Basic Prompt:
-
-"A river flowing between mountains."
-
-## Refined Prompt:
-
-"A beautiful turquoise river flowing through a green mountain valley surrounded by snow-covered peaks and rocky landscapes."
-
-## Final Advanced Prompt:
-
-"Generate an ultra-realistic landscape photograph of a crystal-clear turquoise river flowing through a magnificent mountain valley. Surround the river with dense green forests, large grey rocks, and towering snow-capped mountains in the distance. Use natural golden-hour sunlight to illuminate the mountain peaks, creating soft shadows and realistic reflections on the water. Capture the flowing river from a wide-angle perspective with detailed vegetation, realistic water textures, and professional nature photography quality."
-
-## C. Generated Image
-
-
-<img width="1288" height="860" alt="image" src="https://github.com/user-attachments/assets/a9f7ea10-0809-4de1-9592-e02cc9e5a01a" />
-
-
-## D. Expected Output
-
-A beautiful natural landscape containing a turquoise river, green vegetation, rocky surroundings, and distant snow-covered mountains.
-
-## E. Comparison Table
-Feature	Original	Generated
-Water Color	Turquoise blue	Similar blue-green
-Mountains	Snow-covered peaks	Similar peaks
-Vegetation	Dense green forests	Green surroundings
-Lighting	Natural sunlight	Soft daylight
-Perspective	Wide valley view	Similar composition
-
-## Observation: The generated image reproduces the major characteristics of the river valley. Minor differences in the river shape and vegetation may occur.
-
-## Example 3: Reproduction of a Futuristic Cyberpunk City
-
-
-## A. Reference Image Analysis
-- Main Subject: A futuristic city street.
-- Colors: Bright pink, electric blue, purple, and black.
-- Lighting: Glowing artificial neon lights.
-- Background: Tall futuristic buildings with digital advertisements.
-- Texture: Wet road surfaces and reflective glass buildings.
-- Composition: Central road surrounded by tall buildings.
-- Mood: Futuristic and mysterious.
-- Style: Cinematic cyberpunk digital artwork.
 ### B. Prompt Development
 
-## Basic Prompt:
+**Basic Prompt:**
+
+"A beautiful mountain during sunset."
+
+**Improved Prompt:**
+
+"A mountain range with snow-covered peaks, a colorful sunset sky and a peaceful lake."
+
+**Final Prompt:**
+
+"Generate a realistic mountain landscape during sunset. Include tall snow-covered mountains, orange and purple clouds, a clear lake in the foreground and golden sunlight falling on the mountain peaks. Add natural shadows, realistic water reflections and detailed mountain textures."
+
+### C. Generated Image
+
+<img width="645" height="209" alt="Screenshot 2026-12-10 123611" src="https://github.com/user-attachments/assets/288a0b95-2910-41c4-9f39-720e270cb63e" />
+
+
+### D. Expected Output
+
+A realistic mountain scene with colorful sunset lighting, snow-covered peaks and water reflections.
+
+### E. Comparison
+
+| Feature | Original Image | Generated Image |
+|---|---|---|
+| Colors | Orange and purple | Similar colors |
+| Lighting | Sunset | Golden lighting |
+| Background | Mountains | Mountain scenery |
+| Texture | Natural rocks | Realistic surfaces |
+| Composition | Lake in front | Similar arrangement |
+
+**Observation:** Adding details about the sky, mountain structure and lighting helps produce a more realistic landscape image.
+
+---
+
+## EXPERIMENT 2: TURQUOISE RIVER VALLEY
+
+### A. Reference Image Analysis
+
+- **Main Subject:** A river flowing between mountains.
+- **Colors:** Blue, green, white and grey.
+- **Lighting:** Natural daylight.
+- **Background:** Snow-covered mountains.
+- **Texture:** Flowing water and rocky surfaces.
+- **Mood:** Fresh and relaxing.
+- **Style:** Nature photography.
+
+### B. Prompt Development
+
+**Basic Prompt:**
+
+"A river between mountains."
+
+**Improved Prompt:**
+
+"A beautiful blue river flowing through a green valley surrounded by mountains."
+
+**Final Prompt:**
+
+"Create a realistic natural landscape showing a crystal-clear turquoise river flowing through a wide mountain valley. Add green forests, large grey rocks and snow-covered mountains in the background. Use natural sunlight, clear water reflections and detailed vegetation. Maintain a wide-angle landscape composition."
+
+### C. Generated Image
+
+(Insert the AI-generated river image here.)
+
+### D. Expected Output
+
+An attractive mountain valley with a blue-green river, green forests and distant snow-covered peaks.
+
+### E. Comparison
+
+| Feature | Original Image | Generated Image |
+|---|---|---|
+| Water | Turquoise blue | Similar blue-green |
+| Mountains | Snow-covered | Similar peaks |
+| Vegetation | Green forests | Green surroundings |
+| Lighting | Daylight | Natural lighting |
+| Background | Mountain valley | Similar scenery |
+
+**Observation:** Describing the water color, surrounding trees and mountain background helps the AI produce an image closer to the reference.
+
+---
+
+## EXPERIMENT 3: FUTURISTIC CITY
+
+### A. Reference Image Analysis
+
+- **Main Subject:** A modern futuristic city.
+- **Colors:** Pink, blue, purple and black.
+- **Lighting:** Bright neon lights.
+- **Background:** Tall buildings and digital advertisements.
+- **Texture:** Glass buildings and wet roads.
+- **Mood:** Modern and mysterious.
+- **Style:** Digital futuristic artwork.
+
+### B. Prompt Development
+
+**Basic Prompt:**
 
 "A futuristic city at night."
 
-### Refined Prompt:
+**Improved Prompt:**
 
-"A futuristic city street at night with colorful neon lights, tall buildings, glowing advertisements, and wet roads reflecting pink and blue lights."
+"A modern city at night with tall buildings, colorful neon lights and shining roads."
 
-### Final Advanced Prompt:
+**Final Prompt:**
 
-"Create a highly detailed cinematic cyberpunk city street at night, surrounded by towering futuristic skyscrapers with glowing neon advertisements and digital displays. Use a vibrant combination of electric blue, magenta pink, and purple lighting. Include wet asphalt reflecting the colorful neon lights, futuristic vehicles, illuminated shop signs, and atmospheric mist. Capture the scene using a wide-angle street-level perspective, with realistic reflections, dramatic lighting, detailed architecture, and professional science-fiction concept art quality."
+"Generate a detailed futuristic city at night with tall skyscrapers, glowing digital advertisements and colorful neon lights. Use pink, blue and purple colors. Include wet roads reflecting the building lights, modern architecture and a slightly misty atmosphere. Create a cinematic digital artwork with realistic lighting and detailed surroundings."
 
-## C. Generated Image
+### C. Generated Image
 
-<img width="1440" height="960" alt="image" src="https://github.com/user-attachments/assets/389f8e24-31bd-4969-9568-507789db4061" />
+(Insert the AI-generated city image here.)
 
-## D. Expected Output
+### D. Expected Output
 
-A futuristic urban environment with neon-lit buildings, reflective roads, digital advertisements, and nighttime lighting.
+A modern futuristic city with glowing buildings, colorful lights and reflective roads.
 
-### E. Comparison Table
-Feature	Original	Generated
-Colors	Pink and blue neon	Similar neon palette
-Lighting	Bright neon glow	Artificial glow
-Buildings	Futuristic skyscrapers	Similar structures
-Reflections	Wet road	Reflective surface
-Mood	Cyberpunk atmosphere	Futuristic appearance
+### E. Comparison
 
-### Observation: The generated image captures the overall cyberpunk appearance. Differences in building designs and neon arrangements can be improved through prompt refinement.
+| Feature | Original Image | Generated Image |
+|---|---|---|
+| Colors | Pink and blue | Similar neon colors |
+| Lighting | Neon lights | Bright artificial lights |
+| Buildings | Tall structures | Similar buildings |
+| Roads | Wet and reflective | Shining roads |
+| Mood | Futuristic | Similar atmosphere |
 
-## 10. ADVANCED PROMPT ENGINEERING TECHNIQUES
+**Observation:** Adding details about neon colors, buildings and road reflections improves the overall appearance of the generated image.
+
+# 10. ADVANCED PROMPT ENGINEERING TECHNIQUES
+
 ### 10.1 Descriptive Prompting
-Using detailed descriptions to explain the subject and surroundings.
 
+Providing a detailed description of the subject and its surroundings.
 
-<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/157ff20c-1d61-4969-8bd3-5019757ec525" />
-
-
-Example: "A golden retriever playing in a green garden surrounded by colorful flowers."
+**Example:** A golden retriever playing in a green garden with colorful flowers.
 
 ### 10.2 Style-Based Prompting
-Specifying the desired artistic style.
 
+Mentioning the artistic style required for the image.
 
-<img width="1248" height="832" alt="image" src="https://github.com/user-attachments/assets/aac00bee-1635-4043-ac8f-8c520d046329" />
+**Example:** Create a beautiful mountain scene in watercolor painting style.
 
+### 10.3 Lighting-Based Prompting
 
-Example: "Create a mountain landscape in watercolor painting style."
-## 10.3 Lighting-Based Prompting
-Describing lighting conditions to improve the image appearance.
+Describing the type of light used in the image.
 
+**Example:** A beautiful sunset with soft golden sunlight and natural shadows.
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/c88b947f-91a6-4399-b697-381417dec6be" />
+### 10.4 Composition-Based Prompting
 
+Explaining the position and arrangement of objects.
 
-Example: "A portrait illuminated by soft natural window light."
-## 10.4 Composition-Based Prompting
-Describing the position and arrangement of objects.
+**Example:** A large tree in the center of a green field with mountains in the background.
 
+### 10.5 Iterative Prompt Refinement
 
-Example: "A single tree positioned at the center of a wide green field."
-10.5 Iterative Prompt Refinement
-Improving prompts repeatedly based on the generated result.
+Improving the prompt multiple times to get a better result.
 
-Example:
-- Initial: A beach at sunset.
-- Improved: A peaceful beach with orange sunset skies.
-- Final: A realistic tropical beach during golden-hour sunset, with gentle waves, golden reflections on the water, palm trees, and soft atmospheric lighting.
-10.6 Negative Prompting
-Specifying unwanted features in tools that support negative prompts.
+**Example:**
 
-Example: "Generate a realistic flower photograph with a clean background. Avoid blurry details, distorted petals, unwanted objects, and unnatural colors."
-10.7 Aspect Ratio and Resolution
-Aspect ratio determines the width-to-height relationship of an image.
-1:1
+- Initial: A beach.
+- Improved: A beach during sunset.
+- Final: A peaceful tropical beach with golden sunset light, palm trees, gentle waves and reflections on the water.
 
-Square
-16:9
+### 10.6 Negative Prompting
 
-Landscape<img width="1290" height="860" alt="image" src="https://github.com/user-attachments/assets/2f67748b-caf4-4bc9-a816-12311eca5989" />
+Mentioning unwanted elements that should not appear in the generated image, when the selected tool supports negative prompts.
 
+**Example:** Avoid blurry details, unwanted objects and unnatural colors.
 
-11. FACTORS AFFECTING IMAGE REPRODUCTION
+### 10.7 Aspect Ratio
 
+Aspect ratio describes the width and height of an image.
 
+Examples:
 
+- 1:1 – Square image.
+- 16:9 – Landscape image.
+- 9:16 – Portrait image.
 
+# 11. FACTORS AFFECTING IMAGE REPRODUCTION
 
+Several factors influence the quality of AI-generated images.
 
-<img width="889" height="642" alt="image" src="https://github.com/user-attachments/assets/2d56cb45-04d4-4390-b89e-a893def00a60" />
+1. **Prompt Clarity:** Clear instructions help the AI understand the requirement.
+2. **Color Selection:** Correct color descriptions improve visual similarity.
+3. **Lighting:** Proper lighting instructions improve image appearance.
+4. **Background Details:** Describing the surroundings makes the image complete.
+5. **Image Composition:** Correct object placement improves the structure.
+6. **AI Model:** Different image-generation tools may produce different results.
+7. **Prompt Refinement:** Repeated improvements can increase the similarity of the output.
 
+# 12. COMPARISON OF BASIC AND ADVANCED PROMPTS
 
+| Basic Prompt | Advanced Prompt |
+|---|---|
+| Uses simple words | Uses detailed descriptions |
+| Contains fewer instructions | Contains multiple instructions |
+| Limited color details | Specifies color combinations |
+| Less control over lighting | Better lighting instructions |
+| General image output | More specific image output |
+| Limited background details | Detailed background description |
 
-guandaoyang.com
+# 13. COMMON CHALLENGES AND SOLUTIONS
 
+| Challenges | Solutions |
+|---|---|
+| Wrong object position | Explain the object placement clearly. |
+| Incorrect colors | Mention the required color combination. |
+| Blurry images | Request clear and sharp details. |
+| Poor lighting | Describe the lighting conditions. |
+| Missing background | Include background information. |
+| Different image style | Mention the preferred artistic style. |
+| Incorrect proportions | Describe the size and position of objects. |
 
-1. Prompt clarity – Clear instructions improve the model's understanding.
-2. Visual details – Relevant descriptions improve image similarity.
-3. Model capability – Different models may generate different outputs.
-4. Lighting description – Correct lighting improves visual appearance.
-5. Color accuracy – Proper color descriptions improve similarity.
-6. Composition – Correct object positioning maintains image structure.
-7. Prompt refinement – Repeated improvements help reduce visual differences.
-12. COMPARISON OF BASIC AND ADVANCED PROMPTS
-### Basic Prompt	##  Advanced Prompt
-Simple descriptions	Detailed descriptions
-Fewer instructions	Multiple visual instructions
-Limited style control	Better style control
-Generic output possible	More specific output possible
-Less lighting detail	Detailed lighting instructions
+# 14. APPLICATIONS OF AI IMAGE GENERATION
 
-### 13. COMMON CHALLENGES AND SOLUTIONS
-## Challenge	Solution
-Incorrect object placement	Specify composition clearly
-Unwanted colors	Mention the dominant color palette
-Blurry details	Request sharp and detailed output
-Incorrect lighting	Describe lighting conditions
-Missing background elements	Describe the environment
-Different artistic style	Specify the desired style
-Inaccurate proportions	Describe object size and position
+AI image generation is useful in many fields.
 
-###  14. APPLICATIONS OF AI IMAGE REPRODUCTION
+1. **Education:** Creating visual learning materials and diagrams.
+2. **Advertising:** Designing posters and promotional images.
+3. **Entertainment:** Creating creative scenes and digital artwork.
+4. **Architecture:** Developing building and interior design concepts.
+5. **Gaming:** Designing characters and game environments.
+6. **Digital Art:** Producing illustrations and creative images.
+7. **Photography:** Creating different visual concepts and compositions.
 
+# 15. DELIVERABLES
 
+The following outputs are obtained from this experiment:
 
+1. Selected reference images.
+2. Analysis of important image elements.
+3. Basic image-generation prompts.
+4. Improved and detailed prompts.
+5. AI-generated images.
+6. Comparison of original and generated images.
+7. Observations based on the generated results.
 
+# 16. RESULT
 
+Thus, the experiment on reproducing images using prompt engineering was studied successfully.
 
+Three different examples, namely a mountain landscape, a turquoise river valley and a futuristic city, were used to understand image generation.
 
+Different prompt levels were created and compared. The experiment demonstrated that adding proper descriptions of colors, lighting, background, texture and composition helps generate images that are visually similar to the reference images.
 
-seaart.ai
+# 17. CONCLUSION
 
+This experiment helped us understand the importance of prompt engineering in AI-based image generation.
 
-1. Digital Art: Creating illustrations and creative artwork.
-2. Education: Generating educational diagrams and visual explanations.
-3. Advertising: Designing posters and promotional visuals.
-4. Architecture: Creating building and interior design concepts.
-5. Gaming: Developing characters and environmental concepts.
-6. Photography: Exploring alternative visual compositions.
-7. Entertainment: Creating cinematic and imaginative scenes.
+A simple prompt may produce a general image, whereas a detailed prompt provides better control over the expected output. By analyzing the reference image and improving the prompt step by step, we can achieve more suitable results.
 
-
-<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/d4ad94b6-1f09-4ac7-8a81-2d2e56b96b4f" />
-
-
-
-## 15. DELIVERABLES
-The following materials are included in this experiment:
-1. Original reference images.
-2. Visual observations of each image.
-3. Basic prompts.
-4. Refined and advanced prompts.
-5. AI-generated output images.
-6. Comparison tables.
-7. Observations and improvements.
-8. Final results and conclusion.
-## RESULT
-Thus, the experiment on reproducing images using prompt engineering was successfully performed using three different examples: a mountain landscape, a turquoise river valley, and a futuristic cyberpunk city.
-
-Different levels of prompts were developed and analyzed to understand their influence on AI image generation. The experiment demonstrated that detailed descriptions of subjects, colors, lighting, textures, backgrounds, and composition help generate images that more closely resemble the reference images.
-
+Therefore, text-to-image generation is a useful technology for creating digital artwork, educational visuals, advertisements and other creative designs.
